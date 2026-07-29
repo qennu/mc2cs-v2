@@ -1,0 +1,1 @@
+C:\Users\Jaakko\Desktop\.jakke\MC2CS\rust_core\target\release\mctocs_rust.dll: C:\Users\Jaakko\Desktop\.jakke\MC2CS\rust_core\src\greedy_mesh.rs C:\Users\Jaakko\Desktop\.jakke\MC2CS\rust_core\src\halfedge.rs C:\Users\Jaakko\Desktop\.jakke\MC2CS\rust_core\src\lib.rs C:\Users\Jaakko\Desktop\.jakke\MC2CS\rust_core\src\vmap_writer.rs
